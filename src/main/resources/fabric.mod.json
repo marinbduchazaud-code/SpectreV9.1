@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "spectre",
+  "version": "${version}",
+  "name": "Spectre",
+  "description": "Spectre client: modules, ESP, tracers, macros and bots for servers that allow cheats.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.spectre.SpectreClient"]
+  },
+  "mixins": ["spectre.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
